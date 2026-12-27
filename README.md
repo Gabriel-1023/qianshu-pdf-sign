@@ -38,3 +38,9 @@ PDF 与签名只在访问者的浏览器中处理，不上传文件，不需要�
 - 两者单份不超过 100 MB，合计不超过 200 MB；带密码 PDF 需先解除保护。文件仅保存在当前页面内存，关闭前请下载。
 
 技术栈：Vite、PDF.js、pdf-lib、fflate；所有运行资源均在网站内，不使用外部 CDN。
+
+## 原创内容许可
+
+[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)
+
+本仓库中由 Gabriel-1023 创作且有权单独授权的内容采用 [MIT + No Claude（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。该许可不向 Anthropic 及第 2 条列明的其他主体授予任何权利。上游项目、第三方内容及另有许可声明的部分沿用原有条款。
